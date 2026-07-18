@@ -1,6 +1,4 @@
-cd backend
-cd  backend
-npm run seed    
+cd backend   
 npm run dev 
 
 
@@ -11,5 +9,4 @@ npm run dev
 
 
 cd frontend
-npm install
 npm run dev
